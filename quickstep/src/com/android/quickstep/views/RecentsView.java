@@ -2758,6 +2758,7 @@ public abstract class RecentsView<
             mBlurUtils.setDrawLiveTileBelowRecents(true);
             redrawLiveTile();
         }
+        setRunningTaskViewShowScreenshot(true);
         setRunningTaskHidden(false);
         startIconFadeInOnGestureComplete();
         setTaskIconVisible(true);
